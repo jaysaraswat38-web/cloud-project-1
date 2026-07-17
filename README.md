@@ -14,7 +14,9 @@ A simple portfolio website was developed using **HTML** and **CSS**, uploaded to
 
 ---
 
+## 📷 Project Preview
 
+![Website Preview](images/website-preview.png)
 
 ## 🛠️ Technologies Used
 
